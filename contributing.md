@@ -27,7 +27,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/vpSliafhijM6xM5jL">
+  <a href="https://share.google/fXT2s7YVw3vlDyf1g">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-3730A3?style=for-the-badge&logo=google&labelColor=1E1B4B&color=818CF8" alt="Open the Guide" />
   </a>
 </div>
@@ -195,7 +195,7 @@ Adjust order and fanout.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/vpSliafhijM6xM5jL">
+  <a href="https://share.google/fXT2s7YVw3vlDyf1g">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-3730A3?style=for-the-badge&logo=google&labelColor=1E1B4B&color=818CF8" alt="Start the Guide" />
   </a>
 </div>
@@ -316,7 +316,7 @@ Yes — starts from invariants and diagrams.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/vpSliafhijM6xM5jL">
+  <a href="https://share.google/fXT2s7YVw3vlDyf1g">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-3730A3?style=for-the-badge&logo=google&labelColor=1E1B4B&color=818CF8" alt="Open the Guide" />
   </a>
 </div>
